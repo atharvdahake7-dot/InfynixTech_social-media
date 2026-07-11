@@ -1,0 +1,73 @@
+body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    /* background:#9bc3ff; */
+    background-color: #0c4155;
+    margin:0;
+    padding:0;
+}
+
+.navbar{
+    background:#066cf1;
+    color:rgb(30, 248, 1);
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+}
+
+.navbar a{
+    color:rgb(235, 23, 23);
+    text-decoration:none;
+    margin-top: auto;
+    margin-bottom: auto;
+    border: 2px solid #eeff00;
+    background-color: antiquewhite;
+    margin-left:15px;
+}
+
+.container{
+    width:70%;
+    margin:auto;
+    margin-top:20px;
+}
+
+.card{
+    background:rgb(43, 255, 230);
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:20px;
+    border: 3px solid #e5d716;
+    box-shadow:0px 2px 8px rgba(22, 2, 2, 0.1);
+}
+
+.btn{
+    background:#1877f2;
+    color:rgb(244, 8, 8);
+    padding:10px 15px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.btn:hover{
+    background:#166fe5;
+}
+
+input,
+textarea{
+    width:50%;
+    padding:10px;
+    margin-top:10px;
+    margin-bottom:10px;
+    border: 3px solid #3564db;
+    background-color: rgb(162, 224, 100);
+    border-radius:5px;
+}
+
+.auth-box{
+    width:400px;
+    margin:50px auto;
+    background:rgb(21, 230, 188);
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0px 2px 10px rgba(0,0,0,0.1);
+}

@@ -1,0 +1,120 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+</head>
+<body>
+
+<h1>Welcome</h1>
+
+<a href="/create-post">Create Post</a>
+
+&nbsp;&nbsp;
+
+<a href="/register">Register New User</a>
+
+&nbsp;&nbsp;
+
+<a href="/logout">Logout</a>
+
+<hr>
+
+<a href="/create-post">Create Post</a>
+
+<hr>
+
+<% posts.forEach(post=>{ %>
+
+    <h3>
+      <%= post.author ? post.author.username : "Unknown User" %>
+    </h3>
+
+    <p><%= post.content %></p>
+
+    <hr>
+
+<% }) %>
+
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Home</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+<div class="navbar">
+
+<div>
+    <h2>SocialHub</h2>
+</div>
+
+<div>
+    <a href="/create-post">Create Post</a>
+    <a href="/register">Register</a>
+    <a href="/logout">Logout</a>
+</div>
+
+</div>
+
+<div class="container">
+
+<% posts.forEach(post=>{ %>
+
+<div class="card">
+
+<% if(post.author){ %>
+
+<h3><%= post.author.username %></h3>
+
+<a href="/follow/<%= post.author._id %>">
+Follow User
+</a>
+
+<% } else { %>
+
+<h3>Unknown User</h3>
+
+<% } %>
+<% if(post.author){ %>
+
+<a href="/follow/<%= post.author._id %>">
+Follow User
+</a>
+
+<% } %>
+<p>
+<%= post.content %>
+<a href="/like/<%= post._id %>">
+
+👍 Like (<%= post.likes.length %>)
+
+</a>
+<form action="/comment/<%= post._id %>" method="POST">
+
+<input
+type="text"
+name="text"
+placeholder="Write Comment">
+
+<button>
+
+Comment
+
+</button>
+
+</form>
+</p>
+
+</div>
+
+<% }) %>
+
+</div>
+
+</body>
+</html>

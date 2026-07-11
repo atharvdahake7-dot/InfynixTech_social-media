@@ -1,0 +1,45 @@
+<!-- const mongoose = require("mongoose");
+
+const commentSchema = new mongoose.Schema({
+    text:String,
+
+    user:{
+        type:mongoose.Schema.Types.ObjectId,
+        ref:"User"
+    },
+
+    post:{
+        type:mongoose.Schema.Types.ObjectId,
+        ref:"Post"
+    }
+});
+
+module.exports = mongoose.model("Comment",commentSchema); -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<h1>Register</h1>
+
+<form action="/register" method="POST">
+    <input type="text" name="username">
+    <input type="email" name="email">
+    <input type="password" name="password">
+    <button type="submit">Register</button>
+</form>
+
+<!-- <div class="auth-box">
+<h2>Register</h2>
+
+<form action="/register" method="POST">
+...
+</form>
+</div> -->
+
+</body>
+</html>
